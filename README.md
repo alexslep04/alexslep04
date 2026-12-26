@@ -8,7 +8,7 @@ I'm a CS master's student at Virginia Tech who loves building all kinds of thing
 - **[arcade-minigames](https://github.com/alexslep04/arcade-minigames)** — Browser minigames built in TypeScript.
 
 ### Outside of Code
-I love to swim, lift in the gym, and hike!
+I love swimming, lifting, and hiking!
 
 ---
 
