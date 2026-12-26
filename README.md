@@ -12,4 +12,4 @@ I love swimming 🏊, lifting 🏋️, and hiking ⛰️!
 
 ---
 
-If you'd like to chat, feel free to email me at [adsleptsov@gmail.com](mailto:adsleptsov@gmail.com) or connect with me on [LinkedIn](https://www.linkedin.com/in/alex-sleptsov).
+If you'd like to chat, feel free to email me at [adsleptsov@gmail.com](mailto:adsleptsov@gmail.com) or connect with me on [LinkedIn](https://www.linkedin.com/in/alex-sleptsov) !
