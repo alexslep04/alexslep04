@@ -1,4 +1,4 @@
-# Hi, I'm Alex Sleptsov
+# Hi, I'm Alex 
 
 I'm a Computer Science master's student at Virginia Tech who loves building all kinds of things—from AI agents and software tools to classical ML systems.
 
