@@ -1,6 +1,6 @@
 # Hi, I'm Alex
 
-I'm a master's CS student at Virginia Tech who loves building all kinds of things—from AI agents and software tools to classical ML systems.
+I'm a master's CS student at Virginia Tech who loves building all kinds of things, from AI agents and software tools to classical ML systems.
 
 ### Currently Working On
 - **[subagent-skills](https://github.com/alexslep04/subagent-skills)** — Multi-agent coding skills and isolated Git worktree orchestration.
